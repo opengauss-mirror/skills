@@ -36,7 +36,9 @@ skills/
 
 ### 发布运维（release）
 
-暂无
+| Skill | 说明 |
+| --- | --- |
+| [opengauss-npu-index-build](skills/opengauss-npu-index-build/SKILL.md) | 构建和验证包含 GV NPU 向量索引、AGE、SPQ v2 的 openGauss CANN 镜像及安装包 |
 
 ### 协作文档（collaboration）
 
