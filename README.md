@@ -36,7 +36,9 @@ skills/
 
 ### 发布运维（release）
 
-暂无
+| Skill | 说明 |
+| --- | --- |
+| [opengauss-branching-deploy](skills/opengauss-branching-deploy/SKILL.md) | 在本地、Docker 或 K8s + Supabase 环境部署并验收 openGauss 数据分支 |
 
 ### 协作文档（collaboration）
 
