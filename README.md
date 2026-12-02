@@ -32,7 +32,9 @@ skills/
 
 ### 测试（testing）
 
-暂无
+| Skill | 说明 |
+| --- | --- |
+| [opengauss-pr-review](skills/opengauss-pr-review/SKILL.md) | 依据 openGauss 官方规则检视 server PR，核对代码缺陷、升级兼容与测试证据 |
 
 ### 发布运维（release）
 

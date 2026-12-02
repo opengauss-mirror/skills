@@ -1,0 +1,4 @@
+interface:
+  display_name: "openGauss PR 检视"
+  short_description: "依据 openGauss 官方规范检视内核 PR，核对兼容性、测试与缺陷证据"
+  default_prompt: "使用 $opengauss-pr-review 检视指定的 openGauss-server PR，依据官方规则给出有代码证据的中文意见。"
