@@ -35,6 +35,7 @@ skills/
 | Skill | 说明 |
 | --- | --- |
 | [opengauss-pr-review](skills/opengauss-pr-review/SKILL.md) | 依据 openGauss 官方规则检视 server PR，核对代码缺陷、升级兼容与测试证据 |
+| [gitcode-ci-diagnose](skills/gitcode-ci-diagnose/SKILL.md) | 采集 GitCode PR 门禁状态、机器人报告和任务日志，辅助定位失败原因 |
 
 ### 发布运维（release）
 
