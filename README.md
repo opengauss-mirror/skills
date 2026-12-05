@@ -29,6 +29,7 @@ skills/
 | Skill | 说明 |
 | --- | --- |
 | [commit-message](skills/commit-message/SKILL.md) | 根据暂存区改动生成 Conventional Commits 提交信息 |
+| [opengauss-cve-fix](skills/opengauss-cve-fix/SKILL.md) | 回补上游补丁修复 openGauss-third_party 组件 CVE，完成影响分析、编译验证和社区 PR |
 
 ### 测试（testing）
 
