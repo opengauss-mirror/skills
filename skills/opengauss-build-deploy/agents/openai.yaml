@@ -1,0 +1,4 @@
+interface:
+  display_name: "openGauss 编译与同机部署"
+  short_description: "编译指定源码版本，在同机部署单实例或一主一备，验证角色与真实数据复制"
+  default_prompt: "用 $opengauss-build-deploy 编译指定版本，并在一台测试机上部署和验证一主一备。"
