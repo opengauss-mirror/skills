@@ -44,6 +44,7 @@ skills/
 | --- | --- |
 | [opengauss-npu-index-build](skills/opengauss-npu-index-build/SKILL.md) | 构建和验证包含 GV NPU 向量索引、AGE、SPQ v2 的 openGauss CANN 镜像及安装包 |
 | [opengauss-branching-deploy](skills/opengauss-branching-deploy/SKILL.md) | 在本地、Docker 或 K8s + Supabase 环境部署并验收 openGauss 数据分支 |
+| [opengauss-build-deploy](skills/opengauss-build-deploy/SKILL.md) | 从源码编译 openGauss，部署单机或同机一主一备并验证 WAL 复制 |
 
 ### 协作文档（collaboration）
 
