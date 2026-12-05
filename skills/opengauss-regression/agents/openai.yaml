@@ -1,0 +1,4 @@
+interface:
+  display_name: "openGauss 问题单回归"
+  short_description: "按指定构建验证功能问题单的核心 SQL，整理实测判据、结果与终端证据"
+  default_prompt: "用 $opengauss-regression 在指定构建回归这个问题单，给出关键步骤、实际结果和证据。"
